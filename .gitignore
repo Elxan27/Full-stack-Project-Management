@@ -1,0 +1,25 @@
+# Secrets
+backend/.env
+.env
+**/.env
+
+# Node
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/build/
+
+# Laravel / PHP
+vendor/
+**/vendor/
+
+# Laravel caches/logs
+backend/storage/logs/
+backend/storage/framework/
+backend/bootstrap/cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
